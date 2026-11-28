@@ -834,3 +834,16 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px var(--blue-soft)}
 html[lang=bg] h1{font-size:clamp(2.1rem,4.6vw,3.4rem)}
 html[lang=bg] .hero-wall h1{font-size:clamp(2.3rem,4.6vw,3.6rem)}
 html[lang=bg] h1,html[lang=bg] h2,html[lang=bg] h3,html[lang=bg] .price,html[lang=bg] .pc-price b,html[lang=bg] .mq-track{font-feature-settings:"locl" 0}
+
+/* /bg/zashto/ landing from business card */
+.why-list{list-style:none;margin:0;padding:0;display:grid;gap:16px;max-width:860px}
+.why-list li{display:grid;grid-template-columns:64px 1fr;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 28px}
+.why-n{font-family:"Lora",Georgia,serif;font-feature-settings:"locl" 0;font-size:2.2rem;line-height:1;color:#C4502F}
+.why-list h3{font-size:1.2rem;margin-bottom:6px}
+.why-list p{color:var(--neutral);line-height:1.6}
+.why-fix{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);color:var(--midnight)!important}
+.why-fix b{color:#0F7A5A}
+.why-cta{max-width:860px;margin-top:28px;background:#0F2B24;color:#DCE7E1;border-radius:20px;padding:34px 34px;display:grid;gap:20px}
+.why-cta h2{color:#F4FBF8;font-size:1.7rem}
+.why-cta p{margin-top:8px;line-height:1.6}
+@media(max-width:600px){.why-list li{grid-template-columns:1fr;gap:6px;padding:22px 20px}.why-cta{padding:26px 22px}}
